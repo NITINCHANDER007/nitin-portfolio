@@ -1,5 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="16" fill="#030712"/>
-  <path d="M16 46V18h7l18 18V18h7v28h-7L23 28v18h-7Z" fill="#38bdf8"/>
-  <path d="M12 52h40" stroke="#60a5fa" stroke-width="3" stroke-linecap="round"/>
+  <rect width="64" height="64" rx="12" fill="#202020" />
+  <rect x="6" y="6" width="52" height="52" rx="8" fill="none" stroke="#e5756f" stroke-width="2" />
+  <text
+    x="32"
+    y="41"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="26"
+    fill="#f3eee5"
+    letter-spacing="-1"
+  >
+    N<tspan fill="#e5756f">C</tspan>
+  </text>
 </svg>
