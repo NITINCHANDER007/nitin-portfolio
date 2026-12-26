@@ -237,7 +237,7 @@ export const PROJECTS: ProjectEntry[] = [
       "Responsive movie and media discovery platform with TMDB REST API integration, genre filtering, fuzzy search, bookmarking, and trailer playback.",
     tags: "REACT / TAILWIND CSS / TMDB API / VERCEL",
     github: "https://github.com/NITINCHANDER007/next_watch",
-    live: "https://nextwatch-eta.vercel.app",
+    live: "https://nextwatch-pi.vercel.app/",
     liveLabel: "Live Demo",
   },
   {
